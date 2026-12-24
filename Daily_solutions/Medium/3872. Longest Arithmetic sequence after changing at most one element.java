@@ -4,7 +4,7 @@ class Solution {
         int l[]=new int[n];
         int r[]=new int[n];
 
-        //precompute l and r array
+        
         if(n>0) {
             l[0]=1;
             r[n-1]=1;
